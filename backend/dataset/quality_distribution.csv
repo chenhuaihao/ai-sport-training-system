@@ -1,0 +1,13 @@
+﻿sport_type,quality,split,sample_count
+pull-up,bad,test,5
+pull-up,bad,train,19
+pull-up,good,test,13
+pull-up,good,train,54
+push-up,bad,test,5
+push-up,bad,train,19
+push-up,good,test,18
+push-up,good,train,73
+squat,bad,test,5
+squat,bad,train,19
+squat,good,test,16
+squat,good,train,62

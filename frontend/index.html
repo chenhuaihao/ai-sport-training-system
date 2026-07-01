@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI 智能体育训练系统</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-icon">AI</div>
+          <div>
+            <h1>智能体育系统</h1>
+            <p>MediaPipe 运动姿态分析</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <button class="nav-item active" data-page="dashboard">数据总览</button>
+          <button class="nav-item" data-page="students">学生管理</button>
+          <button class="nav-item" data-page="videos">视频管理</button>
+          <button class="nav-item" data-page="history">历史成绩</button>
+          <button class="nav-item" data-page="reports">报告中心</button>
+        </nav>
+        <div class="side-card">
+          <span>今日验收状态</span>
+          <strong>Ready</strong>
+          <p>前端 + 后端 + AI 姿态演示已就绪</p>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">OpenAI Codex Studio Build</p>
+            <h2 id="pageTitle">数据总览</h2>
+          </div>
+          <div class="user-card">
+            <span class="pulse"></span>
+            <div>
+              <small>欢迎回来</small>
+              <strong>admin</strong>
+            </div>
+          </div>
+        </header>
+
+        <section id="dashboardPage" class="page active">
+          <div class="hero">
+            <div>
+              <p class="eyebrow">AI Coach</p>
+              <h3>实时识别人体 33 个关键点，自动计算动作次数与评分</h3>
+              <p>支持本地视频、摄像头实时流、遮挡容错、FPS 显示与训练记录管理。</p>
+              <div class="hero-actions">
+                <button class="primary" id="openUploadBtn">上传训练视频</button>
+                <button class="ghost" id="openDemoBtn">查看备用演示</button>
+              </div>
+            </div>
+            <div class="ai-orb">
+              <span>Pose</span>
+              <strong>33</strong>
+              <small>Landmarks</small>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-card">
+              <span>学生人数</span>
+              <strong id="studentCount">0</strong>
+              <small>Students</small>
+            </article>
+            <article class="stat-card">
+              <span>训练视频</span>
+              <strong id="videoCount">0</strong>
+              <small>Videos</small>
+            </article>
+            <article class="stat-card">
+              <span>累计次数</span>
+              <strong id="totalCount">0</strong>
+              <small>Counts</small>
+            </article>
+            <article class="stat-card">
+              <span>平均分</span>
+              <strong id="avgScore">0</strong>
+              <small>Score</small>
+            </article>
+          </div>
+
+          <div class="panel two-col">
+            <div>
+              <div class="panel-title">
+                <h3>运动项目统计</h3>
+                <span>Training Mix</span>
+              </div>
+              <div id="sportBars" class="sport-bars"></div>
+            </div>
+            <div class="preview-card">
+              <video id="demoVideo" src="/assets/teacher_demo_squat_static.mp4" controls muted></video>
+              <p>无本地视频时，可直接用此素材展示 MediaPipe 识别链路。</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="studentsPage" class="page">
+          <div class="panel">
+            <div class="panel-title">
+              <h3>学生管理</h3>
+              <span>基础信息维护</span>
+            </div>
+            <div class="toolbar">
+              <input id="studentKeyword" placeholder="搜索学生姓名 / 学号" />
+              <button class="primary" id="searchStudentsBtn">搜索</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>学号</th>
+                    <th>姓名</th>
+                    <th>性别</th>
+                    <th>年龄</th>
+                    <th>身高</th>
+                    <th>体重</th>
+                    <th>创建时间</th>
+                  </tr>
+                </thead>
+                <tbody id="studentsTable"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section id="videosPage" class="page">
+          <div class="panel">
+            <div class="panel-title">
+              <h3>视频管理</h3>
+              <span>上传、分析、查看、评分</span>
+            </div>
+            <div class="toolbar">
+              <input id="videoKeyword" placeholder="搜索学生 / 视频名 / 学号" />
+              <select id="sportFilter">
+                <option value="">全部类型</option>
+                <option value="pull-up">pull-up</option>
+                <option value="push-up">push-up</option>
+                <option value="sit-up">sit-up</option>
+                <option value="walk">walk</option>
+                <option value="squat">squat</option>
+                <option value="jump">jump</option>
+              </select>
+              <button class="primary" id="searchVideosBtn">搜索</button>
+              <button class="success" id="uploadBtn">上传视频</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>学生</th>
+                    <th>视频类型</th>
+                    <th>视频</th>
+                    <th>计数</th>
+                    <th>分数</th>
+                    <th>状态</th>
+                    <th>操作</th>
+                  </tr>
+                </thead>
+                <tbody id="videosTable"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section id="historyPage" class="page">
+          <div class="panel">
+            <div class="panel-title">
+              <h3>历史成绩</h3>
+              <span>按训练记录沉淀成长曲线</span>
+            </div>
+            <div id="historyList" class="history-list"></div>
+          </div>
+        </section>
+
+        <section id="reportsPage" class="page">
+          <div class="panel report">
+            <h3>AI 训练报告</h3>
+            <p>系统已完成姿态识别、动作计数、评分、数据统计、视频管理与学生管理闭环。</p>
+            <div class="report-grid">
+              <div>MediaPipe Pose</div>
+              <div>OpenCV Video</div>
+              <div>Flask REST API</div>
+              <div>SQLite Demo DB</div>
+              <div>Camera Mode</div>
+              <div>Beautiful Admin UI</div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div id="modal" class="modal hidden">
+      <div class="modal-card">
+        <button id="closeModalBtn" class="modal-close">×</button>
+        <h3 id="modalTitle">详情</h3>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

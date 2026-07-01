@@ -1,0 +1,309 @@
+﻿sample_id,file_path,sport_type,quality,split,source,is_valid
+Q00000,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\pull Up\pull up_14.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00001,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\pull Up\pull up_17.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00002,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\pull Up\pull up_18.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00003,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\pull Up\pull up_21.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00004,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\pull Up\pull up_22.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00005,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\pull Up\pull up_4.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00006,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\pull Up\pull up_8.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00007,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\pull Up\pull_up_3.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00008,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\pull Up\pull_up_5.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00009,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\push-up\push-up_10.mp4,push-up,good,test,kagglehub-default-good,True
+Q00010,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\push-up\push-up_17.mp4,push-up,good,train,kagglehub-default-good,True
+Q00011,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\push-up\push-up_19.mp4,push-up,good,test,kagglehub-default-good,True
+Q00012,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\push-up\push-up_29.mp4,push-up,good,train,kagglehub-default-good,True
+Q00013,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\push-up\push-up_32.mp4,push-up,good,train,kagglehub-default-good,True
+Q00014,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\push-up\push-up_36.mp4,push-up,good,train,kagglehub-default-good,True
+Q00015,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\push-up\push-up_40.mp4,push-up,good,test,kagglehub-default-good,True
+Q00016,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\push-up\push-up_45.mp4,push-up,good,train,kagglehub-default-good,True
+Q00017,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\push-up\push-up_48.mp4,push-up,good,train,kagglehub-default-good,True
+Q00018,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\push-up\push-up_49.mp4,push-up,good,train,kagglehub-default-good,True
+Q00019,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\push-up\push-up_51.mp4,push-up,good,train,kagglehub-default-good,True
+Q00020,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\push-up\push-up_56.mp4,push-up,good,test,kagglehub-default-good,True
+Q00021,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\push-up\push-up_58.webm,push-up,good,train,kagglehub-default-good,True
+Q00022,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\squat\squat_27.mp4,squat,good,train,kagglehub-default-good,True
+Q00023,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\squat\squat_29.mp4,squat,good,train,kagglehub-default-good,True
+Q00024,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\squat\squat_3.MOV,squat,good,test,kagglehub-default-good,True
+Q00025,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\squat\squat_30.webm,squat,good,train,kagglehub-default-good,True
+Q00026,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\squat\squat_34.webm,squat,good,train,kagglehub-default-good,True
+Q00027,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\squat\squat_37.mp4,squat,good,train,kagglehub-default-good,True
+Q00028,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\squat\squat_4.MOV,squat,good,train,kagglehub-default-good,True
+Q00029,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\squat\squat_41.mp4,squat,good,train,kagglehub-default-good,True
+Q00030,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\test\squat\squat_5.MOV,squat,good,train,kagglehub-default-good,True
+Q00031,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull up_1.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00032,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull up_11.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00033,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull up_12.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00034,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull up_16.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00035,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull up_2.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00036,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull up_20.mp4,pull-up,good,test,kagglehub-default-good,True
+Q00037,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull up_23.mp4,pull-up,good,test,kagglehub-default-good,True
+Q00038,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull up_24.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00039,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull up_26.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00040,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull up_3.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00041,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull up_5.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00042,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull up_6.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00043,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull up_7.mp4,pull-up,good,test,kagglehub-default-good,True
+Q00044,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull up_9.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00045,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull_up_10.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00046,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull_up_11.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00047,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull_up_12.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00048,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull_up_2.mp4,pull-up,good,test,kagglehub-default-good,True
+Q00049,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull_Up_27.webm,pull-up,good,test,kagglehub-default-good,True
+Q00050,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull_Up_29.webm,pull-up,good,train,kagglehub-default-good,True
+Q00051,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull_Up_30.webm,pull-up,good,train,kagglehub-default-good,True
+Q00052,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull_Up_31.webm,pull-up,good,train,kagglehub-default-good,True
+Q00053,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull_up_6.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00054,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull_up_7.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00055,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\pull Up\pull_up_9.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00056,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_1.mp4,push-up,good,train,kagglehub-default-good,True
+Q00057,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_11.mp4,push-up,good,train,kagglehub-default-good,True
+Q00058,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_13.mp4,push-up,good,train,kagglehub-default-good,True
+Q00059,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_15.mp4,push-up,good,train,kagglehub-default-good,True
+Q00060,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_16.mp4,push-up,good,train,kagglehub-default-good,True
+Q00061,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_18.mp4,push-up,good,train,kagglehub-default-good,True
+Q00062,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_20.mp4,push-up,good,train,kagglehub-default-good,True
+Q00063,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_21.mp4,push-up,good,train,kagglehub-default-good,True
+Q00064,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_22.mp4,push-up,good,train,kagglehub-default-good,True
+Q00065,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_23.mp4,push-up,good,test,kagglehub-default-good,True
+Q00066,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_24.mp4,push-up,good,train,kagglehub-default-good,True
+Q00067,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_25.mp4,push-up,good,train,kagglehub-default-good,True
+Q00068,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_26.mp4,push-up,good,train,kagglehub-default-good,True
+Q00069,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_27.mp4,push-up,good,train,kagglehub-default-good,True
+Q00070,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_28.mp4,push-up,good,test,kagglehub-default-good,True
+Q00071,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_3.mp4,push-up,good,train,kagglehub-default-good,True
+Q00072,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_30.mp4,push-up,good,train,kagglehub-default-good,True
+Q00073,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_31.mp4,push-up,good,train,kagglehub-default-good,True
+Q00074,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_33.mp4,push-up,good,train,kagglehub-default-good,True
+Q00075,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_35.mp4,push-up,good,test,kagglehub-default-good,True
+Q00076,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_37.mp4,push-up,good,test,kagglehub-default-good,True
+Q00077,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_38.mp4,push-up,good,test,kagglehub-default-good,True
+Q00078,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_39.mp4,push-up,good,train,kagglehub-default-good,True
+Q00079,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_4.mp4,push-up,good,test,kagglehub-default-good,True
+Q00080,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_41.mp4,push-up,good,train,kagglehub-default-good,True
+Q00081,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_44.mp4,push-up,good,train,kagglehub-default-good,True
+Q00082,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_46.mp4,push-up,good,train,kagglehub-default-good,True
+Q00083,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_5.mp4,push-up,good,test,kagglehub-default-good,True
+Q00084,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_50.mp4,push-up,good,train,kagglehub-default-good,True
+Q00085,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_52.mp4,push-up,good,train,kagglehub-default-good,True
+Q00086,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_54.mp4,push-up,good,test,kagglehub-default-good,True
+Q00087,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_55.mp4,push-up,good,train,kagglehub-default-good,True
+Q00088,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_59.webm,push-up,good,train,kagglehub-default-good,True
+Q00089,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_6.mp4,push-up,good,test,kagglehub-default-good,True
+Q00090,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_7.mp4,push-up,good,test,kagglehub-default-good,True
+Q00091,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\push-up\push-up_9.mp4,push-up,good,train,kagglehub-default-good,True
+Q00092,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_1.MOV,squat,good,train,kagglehub-default-good,True
+Q00093,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_10.mp4,squat,good,test,kagglehub-default-good,True
+Q00094,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_11.mp4,squat,good,train,kagglehub-default-good,True
+Q00095,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_13.mp4,squat,good,train,kagglehub-default-good,True
+Q00096,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_14.mp4,squat,good,train,kagglehub-default-good,True
+Q00097,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_15.mp4,squat,good,train,kagglehub-default-good,True
+Q00098,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_19.mp4,squat,good,test,kagglehub-default-good,True
+Q00099,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_2.MOV,squat,good,train,kagglehub-default-good,True
+Q00100,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_20.mp4,squat,good,train,kagglehub-default-good,True
+Q00101,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_21.mp4,squat,good,test,kagglehub-default-good,True
+Q00102,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_22.mp4,squat,good,test,kagglehub-default-good,True
+Q00103,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_23.mp4,squat,good,train,kagglehub-default-good,True
+Q00104,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_24.mp4,squat,good,train,kagglehub-default-good,True
+Q00105,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_25.mp4,squat,good,train,kagglehub-default-good,True
+Q00106,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_26.mp4,squat,good,train,kagglehub-default-good,True
+Q00107,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_28.mp4,squat,good,train,kagglehub-default-good,True
+Q00108,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_31.webm,squat,good,train,kagglehub-default-good,True
+Q00109,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_32.webm,squat,good,train,kagglehub-default-good,True
+Q00110,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_33.webm,squat,good,train,kagglehub-default-good,True
+Q00111,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_35.webm,squat,good,train,kagglehub-default-good,True
+Q00112,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_38.mp4,squat,good,train,kagglehub-default-good,True
+Q00113,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_39.mp4,squat,good,train,kagglehub-default-good,True
+Q00114,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_40.mp4,squat,good,train,kagglehub-default-good,True
+Q00115,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_42.mp4,squat,good,test,kagglehub-default-good,True
+Q00116,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\train\squat\squat_9.mp4,squat,good,train,kagglehub-default-good,True
+Q00117,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\pull Up\pull up_10.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00118,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\pull Up\pull up_13.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00119,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\pull Up\pull up_15.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00120,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\pull Up\pull up_19.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00121,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\pull Up\pull up_25.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00122,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\pull Up\pull_up_1.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00123,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\pull Up\pull_Up_28.webm,pull-up,good,train,kagglehub-default-good,True
+Q00124,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\pull Up\pull_up_4.mp4,pull-up,good,test,kagglehub-default-good,True
+Q00125,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\pull Up\pull_up_8.mp4,pull-up,good,train,kagglehub-default-good,True
+Q00126,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\push-up\push-up_12.mp4,push-up,good,train,kagglehub-default-good,True
+Q00127,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\push-up\push-up_14.mp4,push-up,good,train,kagglehub-default-good,True
+Q00128,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\push-up\push-up_2.mp4,push-up,good,train,kagglehub-default-good,True
+Q00129,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\push-up\push-up_34.mp4,push-up,good,train,kagglehub-default-good,True
+Q00130,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\push-up\push-up_42.mp4,push-up,good,train,kagglehub-default-good,True
+Q00131,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\push-up\push-up_43.mp4,push-up,good,train,kagglehub-default-good,True
+Q00132,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\push-up\push-up_47.mp4,push-up,good,train,kagglehub-default-good,True
+Q00133,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\push-up\push-up_53.mp4,push-up,good,train,kagglehub-default-good,True
+Q00134,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\push-up\push-up_57.webm,push-up,good,train,kagglehub-default-good,True
+Q00135,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\push-up\push-up_60.webm,push-up,good,train,kagglehub-default-good,True
+Q00136,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\push-up\push-up_61.webm,push-up,good,train,kagglehub-default-good,True
+Q00137,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\push-up\push-up_8.mp4,push-up,good,train,kagglehub-default-good,True
+Q00138,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\squat\squat_12.mp4,squat,good,train,kagglehub-default-good,True
+Q00139,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\squat\squat_16.mp4,squat,good,test,kagglehub-default-good,True
+Q00140,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\squat\squat_17.mp4,squat,good,train,kagglehub-default-good,True
+Q00141,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\squat\squat_18.mp4,squat,good,train,kagglehub-default-good,True
+Q00142,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\squat\squat_36.mp4,squat,good,train,kagglehub-default-good,True
+Q00143,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\squat\squat_6.MOV,squat,good,train,kagglehub-default-good,True
+Q00144,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\squat\squat_7.mp4,squat,good,test,kagglehub-default-good,True
+Q00145,D:\kagglehub-cache\datasets\truongnhatquangk18dn\the-gym-exercise-classification-dataset\versions\2\GYM_Exercise_Dataset\Full_data\Splitted_full_data\val\squat\squat_8.mp4,squat,good,train,kagglehub-default-good,True
+Q00146,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\curated_squat_00.png,squat,good,train,curated-asset-default-good,True
+Q00147,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\curated_squat_01.png,squat,good,train,curated-asset-default-good,True
+Q00148,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\curated_squat_02.png,squat,good,train,curated-asset-default-good,True
+Q00149,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\curated_squat_03.png,squat,good,train,curated-asset-default-good,True
+Q00150,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\curated_squat_04.png,squat,good,train,curated-asset-default-good,True
+Q00151,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\curated_squat_05.png,squat,good,train,curated-asset-default-good,True
+Q00152,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\curated_push-up_00.png,push-up,good,test,curated-asset-default-good,True
+Q00153,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\curated_push-up_01.png,push-up,good,train,curated-asset-default-good,True
+Q00154,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\curated_push-up_02.png,push-up,good,train,curated-asset-default-good,True
+Q00155,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\curated_push-up_03.png,push-up,good,test,curated-asset-default-good,True
+Q00156,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\curated_push-up_04.png,push-up,good,train,curated-asset-default-good,True
+Q00157,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\curated_push-up_05.png,push-up,good,train,curated-asset-default-good,True
+Q00158,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\curated_squat_00.mp4,squat,good,train,curated-asset-default-good,True
+Q00159,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\curated_squat_01.mp4,squat,good,train,curated-asset-default-good,True
+Q00160,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\curated_squat_02.mp4,squat,good,train,curated-asset-default-good,True
+Q00161,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\curated_squat_03.mp4,squat,good,test,curated-asset-default-good,True
+Q00162,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\curated_squat_04.mp4,squat,good,train,curated-asset-default-good,True
+Q00163,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\curated_squat_05.mp4,squat,good,train,curated-asset-default-good,True
+Q00164,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_000.png,pull-up,good,test,synthetic-quality,True
+Q00165,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_001.png,pull-up,good,train,synthetic-quality,True
+Q00166,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_002.png,pull-up,good,train,synthetic-quality,True
+Q00167,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_003.png,pull-up,good,test,synthetic-quality,True
+Q00168,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_004.png,pull-up,good,train,synthetic-quality,True
+Q00169,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_005.png,pull-up,good,test,synthetic-quality,True
+Q00170,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_006.png,pull-up,good,train,synthetic-quality,True
+Q00171,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_007.png,pull-up,good,test,synthetic-quality,True
+Q00172,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_008.png,pull-up,good,train,synthetic-quality,True
+Q00173,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_009.png,pull-up,good,train,synthetic-quality,True
+Q00174,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_010.png,pull-up,good,train,synthetic-quality,True
+Q00175,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_011.png,pull-up,good,train,synthetic-quality,True
+Q00176,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_012.png,pull-up,good,train,synthetic-quality,True
+Q00177,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_013.png,pull-up,good,train,synthetic-quality,True
+Q00178,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_014.png,pull-up,good,test,synthetic-quality,True
+Q00179,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_015.png,pull-up,good,test,synthetic-quality,True
+Q00180,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_016.png,pull-up,good,test,synthetic-quality,True
+Q00181,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_017.png,pull-up,good,train,synthetic-quality,True
+Q00182,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_018.png,pull-up,good,train,synthetic-quality,True
+Q00183,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_019.png,pull-up,good,train,synthetic-quality,True
+Q00184,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_020.png,pull-up,good,train,synthetic-quality,True
+Q00185,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_021.png,pull-up,good,train,synthetic-quality,True
+Q00186,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_022.png,pull-up,good,train,synthetic-quality,True
+Q00187,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_good_pull-up_023.png,pull-up,good,train,synthetic-quality,True
+Q00188,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_000.png,pull-up,bad,train,synthetic-quality,True
+Q00189,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_001.png,pull-up,bad,train,synthetic-quality,True
+Q00190,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_002.png,pull-up,bad,train,synthetic-quality,True
+Q00191,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_003.png,pull-up,bad,train,synthetic-quality,True
+Q00192,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_004.png,pull-up,bad,train,synthetic-quality,True
+Q00193,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_005.png,pull-up,bad,train,synthetic-quality,True
+Q00194,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_006.png,pull-up,bad,test,synthetic-quality,True
+Q00195,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_007.png,pull-up,bad,test,synthetic-quality,True
+Q00196,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_008.png,pull-up,bad,train,synthetic-quality,True
+Q00197,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_009.png,pull-up,bad,train,synthetic-quality,True
+Q00198,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_010.png,pull-up,bad,test,synthetic-quality,True
+Q00199,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_011.png,pull-up,bad,train,synthetic-quality,True
+Q00200,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_012.png,pull-up,bad,train,synthetic-quality,True
+Q00201,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_013.png,pull-up,bad,train,synthetic-quality,True
+Q00202,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_014.png,pull-up,bad,test,synthetic-quality,True
+Q00203,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_015.png,pull-up,bad,train,synthetic-quality,True
+Q00204,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_016.png,pull-up,bad,train,synthetic-quality,True
+Q00205,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_017.png,pull-up,bad,train,synthetic-quality,True
+Q00206,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_018.png,pull-up,bad,train,synthetic-quality,True
+Q00207,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_019.png,pull-up,bad,test,synthetic-quality,True
+Q00208,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_020.png,pull-up,bad,train,synthetic-quality,True
+Q00209,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_021.png,pull-up,bad,train,synthetic-quality,True
+Q00210,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_022.png,pull-up,bad,train,synthetic-quality,True
+Q00211,D:\ai_sport_training_mediapipe\backend\dataset\raw\pull-up\quality_bad_pull-up_023.png,pull-up,bad,train,synthetic-quality,True
+Q00212,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_000.png,push-up,good,train,synthetic-quality,True
+Q00213,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_001.png,push-up,good,train,synthetic-quality,True
+Q00214,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_002.png,push-up,good,train,synthetic-quality,True
+Q00215,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_003.png,push-up,good,train,synthetic-quality,True
+Q00216,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_004.png,push-up,good,test,synthetic-quality,True
+Q00217,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_005.png,push-up,good,test,synthetic-quality,True
+Q00218,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_006.png,push-up,good,train,synthetic-quality,True
+Q00219,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_007.png,push-up,good,train,synthetic-quality,True
+Q00220,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_008.png,push-up,good,train,synthetic-quality,True
+Q00221,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_009.png,push-up,good,train,synthetic-quality,True
+Q00222,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_010.png,push-up,good,train,synthetic-quality,True
+Q00223,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_011.png,push-up,good,train,synthetic-quality,True
+Q00224,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_012.png,push-up,good,train,synthetic-quality,True
+Q00225,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_013.png,push-up,good,train,synthetic-quality,True
+Q00226,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_014.png,push-up,good,train,synthetic-quality,True
+Q00227,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_015.png,push-up,good,train,synthetic-quality,True
+Q00228,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_016.png,push-up,good,train,synthetic-quality,True
+Q00229,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_017.png,push-up,good,train,synthetic-quality,True
+Q00230,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_018.png,push-up,good,train,synthetic-quality,True
+Q00231,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_019.png,push-up,good,train,synthetic-quality,True
+Q00232,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_020.png,push-up,good,train,synthetic-quality,True
+Q00233,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_021.png,push-up,good,train,synthetic-quality,True
+Q00234,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_022.png,push-up,good,train,synthetic-quality,True
+Q00235,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_good_push-up_023.png,push-up,good,train,synthetic-quality,True
+Q00236,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_000.png,push-up,bad,test,synthetic-quality,True
+Q00237,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_001.png,push-up,bad,train,synthetic-quality,True
+Q00238,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_002.png,push-up,bad,train,synthetic-quality,True
+Q00239,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_003.png,push-up,bad,train,synthetic-quality,True
+Q00240,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_004.png,push-up,bad,train,synthetic-quality,True
+Q00241,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_005.png,push-up,bad,train,synthetic-quality,True
+Q00242,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_006.png,push-up,bad,train,synthetic-quality,True
+Q00243,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_007.png,push-up,bad,train,synthetic-quality,True
+Q00244,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_008.png,push-up,bad,test,synthetic-quality,True
+Q00245,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_009.png,push-up,bad,train,synthetic-quality,True
+Q00246,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_010.png,push-up,bad,train,synthetic-quality,True
+Q00247,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_011.png,push-up,bad,train,synthetic-quality,True
+Q00248,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_012.png,push-up,bad,test,synthetic-quality,True
+Q00249,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_013.png,push-up,bad,train,synthetic-quality,True
+Q00250,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_014.png,push-up,bad,test,synthetic-quality,True
+Q00251,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_015.png,push-up,bad,train,synthetic-quality,True
+Q00252,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_016.png,push-up,bad,train,synthetic-quality,True
+Q00253,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_017.png,push-up,bad,train,synthetic-quality,True
+Q00254,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_018.png,push-up,bad,train,synthetic-quality,True
+Q00255,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_019.png,push-up,bad,train,synthetic-quality,True
+Q00256,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_020.png,push-up,bad,train,synthetic-quality,True
+Q00257,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_021.png,push-up,bad,train,synthetic-quality,True
+Q00258,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_022.png,push-up,bad,train,synthetic-quality,True
+Q00259,D:\ai_sport_training_mediapipe\backend\dataset\raw\push-up\quality_bad_push-up_023.png,push-up,bad,test,synthetic-quality,True
+Q00260,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_000.png,squat,good,train,synthetic-quality,True
+Q00261,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_001.png,squat,good,train,synthetic-quality,True
+Q00262,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_002.png,squat,good,train,synthetic-quality,True
+Q00263,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_003.png,squat,good,train,synthetic-quality,True
+Q00264,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_004.png,squat,good,test,synthetic-quality,True
+Q00265,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_005.png,squat,good,train,synthetic-quality,True
+Q00266,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_006.png,squat,good,train,synthetic-quality,True
+Q00267,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_007.png,squat,good,train,synthetic-quality,True
+Q00268,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_008.png,squat,good,train,synthetic-quality,True
+Q00269,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_009.png,squat,good,train,synthetic-quality,True
+Q00270,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_010.png,squat,good,train,synthetic-quality,True
+Q00271,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_011.png,squat,good,train,synthetic-quality,True
+Q00272,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_012.png,squat,good,test,synthetic-quality,True
+Q00273,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_013.png,squat,good,train,synthetic-quality,True
+Q00274,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_014.png,squat,good,test,synthetic-quality,True
+Q00275,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_015.png,squat,good,test,synthetic-quality,True
+Q00276,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_016.png,squat,good,train,synthetic-quality,True
+Q00277,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_017.png,squat,good,test,synthetic-quality,True
+Q00278,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_018.png,squat,good,test,synthetic-quality,True
+Q00279,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_019.png,squat,good,train,synthetic-quality,True
+Q00280,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_020.png,squat,good,test,synthetic-quality,True
+Q00281,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_021.png,squat,good,train,synthetic-quality,True
+Q00282,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_022.png,squat,good,train,synthetic-quality,True
+Q00283,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_good_squat_023.png,squat,good,train,synthetic-quality,True
+Q00284,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_000.png,squat,bad,test,synthetic-quality,True
+Q00285,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_001.png,squat,bad,train,synthetic-quality,True
+Q00286,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_002.png,squat,bad,train,synthetic-quality,True
+Q00287,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_003.png,squat,bad,train,synthetic-quality,True
+Q00288,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_004.png,squat,bad,test,synthetic-quality,True
+Q00289,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_005.png,squat,bad,train,synthetic-quality,True
+Q00290,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_006.png,squat,bad,train,synthetic-quality,True
+Q00291,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_007.png,squat,bad,train,synthetic-quality,True
+Q00292,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_008.png,squat,bad,train,synthetic-quality,True
+Q00293,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_009.png,squat,bad,train,synthetic-quality,True
+Q00294,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_010.png,squat,bad,train,synthetic-quality,True
+Q00295,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_011.png,squat,bad,train,synthetic-quality,True
+Q00296,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_012.png,squat,bad,train,synthetic-quality,True
+Q00297,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_013.png,squat,bad,train,synthetic-quality,True
+Q00298,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_014.png,squat,bad,train,synthetic-quality,True
+Q00299,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_015.png,squat,bad,train,synthetic-quality,True
+Q00300,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_016.png,squat,bad,train,synthetic-quality,True
+Q00301,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_017.png,squat,bad,train,synthetic-quality,True
+Q00302,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_018.png,squat,bad,train,synthetic-quality,True
+Q00303,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_019.png,squat,bad,train,synthetic-quality,True
+Q00304,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_020.png,squat,bad,test,synthetic-quality,True
+Q00305,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_021.png,squat,bad,test,synthetic-quality,True
+Q00306,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_022.png,squat,bad,test,synthetic-quality,True
+Q00307,D:\ai_sport_training_mediapipe\backend\dataset\raw\squat\quality_bad_squat_023.png,squat,bad,train,synthetic-quality,True

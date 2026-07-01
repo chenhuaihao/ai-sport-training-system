@@ -1,0 +1,7 @@
+﻿label,split,sample_count
+pull-up,test,9
+pull-up,train,34
+push-up,test,13
+push-up,train,54
+squat,test,11
+squat,train,43

@@ -1,0 +1,189 @@
+{
+  "info": {
+    "name": "Task5 AI Sport System API Automation",
+    "_postman_id": "7f4f7ef6-8c35-4b71-9fd8-2c2f6d4a6501",
+    "description": "任务5接口自动化测试集合，覆盖登录、学生管理、视频上传、历史记录、打分、性能汇总。",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://127.0.0.1:5000" },
+    { "key": "teacherToken", "value": "" },
+    { "key": "studentToken", "value": "" },
+    { "key": "studentUid", "value": "S24050101" },
+    { "key": "testStudentUid", "value": "T5POSTMAN001" },
+    { "key": "videoId", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "API001 教师登录",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"username\": \"admin\",\n  \"password\": \"admin123\",\n  \"role\": \"teacher\"\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('教师登录成功', function () { pm.response.to.have.status(200); });",
+              "const data = pm.response.json().data;",
+              "pm.collectionVariables.set('teacherToken', data.token);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API001 学生登录",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"username\": \"student\",\n  \"password\": \"123456\",\n  \"role\": \"student\"\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('学生登录成功', function () { pm.response.to.have.status(200); });",
+              "const data = pm.response.json().data;",
+              "pm.collectionVariables.set('studentToken', data.token);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API002 获取当前用户",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{teacherToken}}" }],
+        "url": "{{baseUrl}}/api/auth/userinfo"
+      }
+    },
+    {
+      "name": "API003 查询学生",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{teacherToken}}" }],
+        "url": "{{baseUrl}}/api/students?page=1&pageSize=10"
+      }
+    },
+    {
+      "name": "API004 新增学生",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{teacherToken}}" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": "{{baseUrl}}/api/students",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"uid\": \"{{testStudentUid}}\",\n  \"name\": \"Postman测试学生\",\n  \"sex\": \"男\",\n  \"age\": \"20\",\n  \"height\": \"175\",\n  \"weight\": \"68\"\n}"
+        }
+      }
+    },
+    {
+      "name": "API005 修改学生",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{teacherToken}}" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": "{{baseUrl}}/api/students",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"uid\": \"{{testStudentUid}}\",\n  \"name\": \"Postman测试学生-修改\",\n  \"sex\": \"男\",\n  \"age\": \"20\",\n  \"height\": \"180\",\n  \"weight\": \"70\"\n}"
+        }
+      }
+    },
+    {
+      "name": "API006 删除学生",
+      "request": {
+        "method": "DELETE",
+        "header": [{ "key": "Authorization", "value": "Bearer {{teacherToken}}" }],
+        "url": "{{baseUrl}}/api/students?uid={{testStudentUid}}"
+      }
+    },
+    {
+      "name": "API007 上传视频并分析",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Authorization", "value": "Bearer {{studentToken}}" }],
+        "url": "{{baseUrl}}/api/upload",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            { "key": "uid", "value": "{{studentUid}}", "type": "text" },
+            { "key": "studentName", "value": "陈怀豪", "type": "text" },
+            { "key": "sportType", "value": "pull-up", "type": "text" },
+            { "key": "file", "type": "file", "src": "" }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "if (pm.response.code === 200) {",
+              "  pm.collectionVariables.set('videoId', pm.response.json().videoId);",
+              "}"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API008 查询视频列表",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{teacherToken}}" }],
+        "url": "{{baseUrl}}/api/videos?page=1&pageSize=10"
+      }
+    },
+    {
+      "name": "API009 查询逐帧历史",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{teacherToken}}" }],
+        "url": "{{baseUrl}}/api/videos/{{videoId}}/history"
+      }
+    },
+    {
+      "name": "API010 AI评分",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Authorization", "value": "Bearer {{teacherToken}}" }],
+        "url": "{{baseUrl}}/api/videos/{{videoId}}/score"
+      }
+    },
+    {
+      "name": "API011 删除视频",
+      "request": {
+        "method": "DELETE",
+        "header": [{ "key": "Authorization", "value": "Bearer {{teacherToken}}" }],
+        "url": "{{baseUrl}}/api/videos/{{videoId}}"
+      }
+    },
+    {
+      "name": "API012 任务5性能汇总",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{teacherToken}}" }],
+        "url": "{{baseUrl}}/api/testing/metrics"
+      }
+    }
+  ]
+}

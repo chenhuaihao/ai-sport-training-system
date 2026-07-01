@@ -1,0 +1,53 @@
+{
+  "best_model": "random_forest",
+  "best_accuracy": 0.944,
+  "per_class_accuracy": {
+    "pull-up": 0.875,
+    "push-up": 0.9803921568627451,
+    "squat": 0.9523809523809523
+  },
+  "phase_profiles": {
+    "pull-up": {
+      "low": 84.87407252462867,
+      "high": 167.61327038691257,
+      "mean": 121.90017357293397
+    },
+    "push-up": {
+      "low": 84.66709721055214,
+      "high": 172.94426949602658,
+      "mean": 133.01057689034462
+    },
+    "squat": {
+      "low": 141.8145878541814,
+      "high": 176.33761264679993,
+      "mean": 150.147283779154
+    }
+  },
+  "models": [
+    {
+      "model_name": "random_forest",
+      "accuracy": 0.944,
+      "per_class_accuracy": {
+        "pull-up": 0.875,
+        "push-up": 0.9803921568627451,
+        "squat": 0.9523809523809523
+      }
+    },
+    {
+      "model_name": "svc_rbf",
+      "accuracy": 0.928,
+      "per_class_accuracy": {
+        "pull-up": 0.78125,
+        "push-up": 1.0,
+        "squat": 0.9523809523809523
+      }
+    }
+  ],
+  "train_rows": 462,
+  "test_rows": 125,
+  "trained_at": "2026-06-29 10:30:37",
+  "threshold_passed": {
+    "overall": true,
+    "per_class": true
+  }
+}
